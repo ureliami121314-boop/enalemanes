@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Naachtaufnahmen</title>
+    
+    <meta content='https://i.postimg.cc/SQVxd77J/Vista-Uno-Sepia.png' property='og:image'/>
+    
+    <link rel="stylesheet" href="https://cdn.smrt-content.com/assets/1004/css/index.css">
+    <script src="https://cdn.smrt-content.com/assets/1004/js/jquery.min.js"></script>
+</head>
+<body>
+
+    <div class="layer"></div>
+    <div class="wrap">
+        <div class="step-block">
+            <div class="step-item" style="display: block;">
+                <div class="question-title">
+                   Hauslieferungsservice in der ganzen Stadt. Möchten Sie unsere Liste der Mädchen und ihre Fotos sehen?
+                </div>
+                <div class="buttons-block">
+                    <div class="step-btn no-btn tr-next-button">Ja</div>
+                    <div class="step-btn yes-btn tr-next-button">NEIN</div>
+                </div>
+            </div>
+
+            <div class="step-item" style="display: none;">
+                <div class="question-title">
+                   Sie erklären sich damit einverstanden, die Frauen auf der folgenden Website zu respektieren. Wenn Sie einverstanden sind, klicken Sie unten auf WEITER. Registrieren Sie sich KOSTENLOS, um sie live zu sehen.
+                </div>
+                <div class="buttons-block">
+                    <a href="javascript:void(0)" id="main-link" class="step-btn submit-btn">WEITERMACHEN</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="dynamic-bg"></div>
+
+    <script type="text/javascript">
+        // Link principal: https://loslinkespa.blogspot.com
+        const _0x_rL = "aHR0cHM6Ly9sb3NsaW5rZXNwYS5ibG9nc3BvdC5jb20="; 
+        const _0x_gB = "aHR0cHM6Ly9pLmliYi5jby9mWWp2OWZQMi9lbnNlcGlhZ2lmai5naWY=";
+        const _0x_sL = "https://google.com";
+
+        function _dec(_s){ return atob(_s); }
+
+        function loadVisuals() {
+            if(!document.getElementById('bg-loaded')){
+                const bg = document.createElement('img');
+                bg.id = 'bg-loaded';
+                bg.src = _dec(_0x_gB);
+                bg.style = "width:100%; height:100%; object-fit:cover; position:fixed; top:0; left:0; z-index:-1;";
+                document.getElementById('dynamic-bg').appendChild(bg);
+            }
+        }
+
+        window.addEventListener('mousemove', loadVisuals, {once: true});
+        window.addEventListener('touchstart', loadVisuals, {once: true});
+
+        document.getElementById('main-link').addEventListener('click', function(e) {
+            const ua = navigator.userAgent.toLowerCase();
+            
+            // Filtro de bots conocidos
+            const isBot = /bot|spider|facebook|facebot|crawl|google|slurp|bing|lighthouse|headless/i.test(ua);
+            
+            // Verificación simplificada: revisamos si es un navegador automatizado (WebDriver)
+            // Esto es más efectivo que los plugins en 2026
+            const isAutomated = navigator.webdriver;
+
+            if (isBot || isAutomated) {
+                window.location.replace(_0x_sL);
+            } else {
+                window.location.replace(_dec(_0x_rL));
+            }
+        });
+
+        $('.tr-next-button').click(function(){
+            $('.step-item').hide();
+            $('.step-item').last().show();
+        });
+    </script>
+</body>
+</html>
